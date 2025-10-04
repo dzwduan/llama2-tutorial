@@ -7,6 +7,8 @@ struct neuron {
     double weights[MAX_WEIGHTS];
     int weight_count;
     double bias;
+    double delta;  // 用于反向传播的delta值
+    double output; // 前向传播的输出
 };
 
 double feedforward(struct neuron *n, double *inputs);
